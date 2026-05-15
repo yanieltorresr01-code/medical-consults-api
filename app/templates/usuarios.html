@@ -1,0 +1,34 @@
+{% extends "layout.html" %} 
+{% block title %}Lista de Usuarios{% endblock %} 
+{% block content %}
+
+<h3 class="mb-4">Lista de Usuarios Registrados</h3>
+
+<table class="table table-striped table-hover">
+  <thead class="table-light">
+    <tr>
+      <th>Username</th>
+      <th>Email</th>
+      <th>Rol</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for usuario in usuarios %}
+    <tr>
+      <td>{{ usuario.username }}</td>
+      <td>{{ usuario.email }}</td>
+      <td>
+        {% if usuario.role.name == 'Admin' %}
+        <span class="badge bg-danger">Admin</span>
+        {% elif usuario.role.name == 'Medico' %}
+        <span class="badge bg-primary">Médico</span>
+        {% elif usuario.role.name == 'Paciente' %}
+        <span class="badge bg-success">Paciente</span>
+        {% endif %}
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+{% endblock %}
