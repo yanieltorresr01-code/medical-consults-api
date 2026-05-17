@@ -1,0 +1,10 @@
+PUT http://127.0.0.1:5000/citas/1
+Content-Type: application/json
+
+{
+    "fecha": "2026-06-02 11:00",
+    "motivo": "Consulta de seguimiento",
+    "status": "completada",
+    "paciente_id": 3,
+    "medico_id": 2
+}

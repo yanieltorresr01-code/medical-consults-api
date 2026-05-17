@@ -1,0 +1,10 @@
+POST http://127.0.0.1:5000/citas
+Content-Type: application/json
+
+{
+    "fecha": "2026-06-01 10:00",
+    "motivo": "Consulta general",
+    "status": "pendiente",
+    "paciente_id": 3,
+    "medico_id": 2
+}
